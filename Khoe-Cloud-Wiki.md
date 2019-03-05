@@ -1,4 +1,4 @@
-## Welcome to the khoe-ansible wiki!
+## Welcome!
 
 There's not much here yet.
 
