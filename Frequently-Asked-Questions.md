@@ -17,7 +17,8 @@ You can *share* your files, movies, music with your family, pals without paying 
 
 ### Why not just buy a NAS from Synology or another manufacturer?
 
-1. Their hardware is really expensive. For the same price you can much better performance.
+1. Their hardware is really expensive. For the same price you can get _much_ better performance.
+2. You can run Khoe on an old laptop or an inexpensive mini PC. Reuse, reduce, recycle!
 
 ### Can I backup my laptop / computer to khoe?
 
