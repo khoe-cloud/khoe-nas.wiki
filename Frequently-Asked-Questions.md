@@ -4,6 +4,8 @@ All your data in one place instead of different versions and copies on multiple 
 
 Fast access speed and low cost. Keeping files local means much better read and write performance. When watching a movie you don't want to load it from a data center.
 
+Decentralized infrastructure also has the advantage that it's much less interesting to crackers than a data center containing data of millions of clients.
+
 Hard disk storage is relatively cheap.
 
 (But only keep the important files which are unique in the remote backup. No need to backup Hollywood movies.)
