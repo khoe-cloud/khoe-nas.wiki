@@ -1,9 +1,8 @@
 ### Why self-host and not keep everything in a data center?
 
-All your data in one place instead of different versions and copies on multiple computers and services.
+All your data in one place instead of different versions and copies on multiple computers and services. Automatic and regular backup, means you can go back to older versions of your files.
 
-Fast access speed and low cost. Keeping files local means much better read and write performance. When watching a movie you don't want
-to load it from a data center.
+Fast access speed and low cost. Keeping files local means much better read and write performance. When watching a movie you don't want to load it from a data center.
 
 Hard disk storage is relatively cheap.
 
