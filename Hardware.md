@@ -8,5 +8,8 @@
 ### ARMv7
 
 - Banana Pi M1
+- Rock 64
 
 ## Tested (reported as functional)
+
+nothing here yet
