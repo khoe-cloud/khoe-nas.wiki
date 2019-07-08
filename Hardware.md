@@ -11,7 +11,7 @@
 
 ### ARMv8
 
-- Rock 64
+- [Rock64](https://www.pine64.org/devices/single-board-computers/rock64/) (our recommendation for a 25$ board with good performance)
 
 ## Tested (reported as functional)
 
